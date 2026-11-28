@@ -43,7 +43,7 @@ Create `config.json` in the same folder:
 }
 ```
 
-Do not upload `config.json`, model files or `best.pt` to GitHub.
+
 
 ## Run
 
