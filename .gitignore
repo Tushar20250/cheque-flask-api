@@ -1,0 +1,4 @@
+config.json
+*.pt
+__pycache__/
+Result/
